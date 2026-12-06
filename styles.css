@@ -3,50 +3,111 @@
     margin: 10px;
 }
 
-h1{
+/* ---------- Encabezado: título a la izquierda, logo + botón a la derecha ---------- */
+.encabezado {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    margin: 10px;
+}
+
+h1 {
+    flex: 1;
+    margin: 0;
+    display: flex;
+    align-items: center;
     text-align: left;
-    background-color: rgb(57, 87, 221);
-    padding: 6%;
-    width: 90%;
+    background: linear-gradient(135deg, rgb(57, 87, 221), rgb(30, 50, 160));
+    border-radius: 14px;
+    padding: 40px 48px;
     color: white;
-    font-size: 50px;
+    font-size: clamp(28px, 4vw, 50px);
+    line-height: 1.1;
 }
 
-#iniciarsesion{
-    width: 12%;
-    height: 12%;
-    padding: 2%;
-    justify-content: center;  
-    align-items: center;    
+.marca {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 0;
+    padding: 18px 24px;
+    background: white;
+    border: 1px solid rgb(220, 226, 247);
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(57, 87, 221, 0.12);
 }
 
-#txt2{
+.logo {
+    width: 130px;
+    height: auto;
+    margin: 0;
+    display: block;
+}
+
+.btn-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgb(0, 51, 255), rgb(0, 20, 120));
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 51, 255, 0.3);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-login svg {
+    margin: 0;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 51, 255, 0.4);
+}
+
+.btn-login:focus-visible {
+    outline: 3px solid rgb(106, 126, 216);
+    outline-offset: 3px;
+}
+
+/* En pantallas pequeñas el logo baja debajo del título */
+@media (max-width: 700px) {
+    .encabezado { flex-direction: column; }
+    h1 { padding: 28px 24px; }
+    .marca { flex-direction: row; justify-content: space-between; }
+    .logo { width: 80px; }
+}
+
+/* ---------- Contenido ---------- */
+#txt2 {
     width: 65%;
 }
 
-h2{
+h2 {
     padding-bottom: 10px;
-    padding-top:10px;
+    padding-top: 10px;
     padding-left: 20px;
 }
 
-#div1{
+.bloque {
     width: 65%;
-    
-}
-#importante{
-    width: 65%;
-    
 }
 
-p{
+p {
     border-left: 4px solid;
     margin-left: 40px;
-    padding-left:15px;
+    padding-left: 15px;
     border-color: rgb(106, 126, 216);
 }
 
-#atencion{
+.atencion {
     width: 65%;
     text-align: center;
     margin: 10px;
@@ -55,5 +116,3 @@ p{
     border: 2px dashed;
     border-color: rgb(57, 87, 221);
 }
-
-
