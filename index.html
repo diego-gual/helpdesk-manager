@@ -14,16 +14,14 @@
 
         <div class="marca">
             <img class="logo" src="./imagenes/logo.png" alt="Logo de Empresa">
+            <script src="script.js" defer></script>
             <a class="btn-login" href="login.html">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
-                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="8" r="4"></circle>
-                    <path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"></path>
-                </svg>
                 Iniciar sesión
             </a>
         </div>
     </header>
+
+    <br>
 
     <div id="txt2">
         <p>
@@ -109,7 +107,7 @@
 
         <h2>Registrar nueva solicitud</h2>
 
-        <p>
+        <p style="width: 65%;">
             Completa los siguientes campos para registrar tu incidencia.
             La información proporcionada será utilizada por el equipo
             de Soporte TI para evaluar y gestionar tu solicitud.
@@ -121,19 +119,20 @@
 
         <form id="uploadForm">
 
-            <label for="description">Descripción de la incidencia</label>
+            <label style="margin-left: 40px;" for="description">Descripción de la incidencia</label>
 
             <textarea
                 id="description"
                 name="description"
                 maxlength="500"
                 placeholder="Describe el problema..."
+                style="width: 50%; margin-left: 40px;"
                 required
             ></textarea>
 
             <p id="charCount">0/500</p>
 
-            <label for="image">Evidencia del problema</label>
+            <label style="margin-left: 40px;" for="image">Evidencia del problema</label>
 
             <p>
                 Adjunta una captura de pantalla o fotografía que permita
@@ -146,9 +145,10 @@
                 name="image"
                 accept="image/*"
                 required
+                style="margin-left: 40px;"
             >
 
-            <button type="submit">Enviar solicitud</button>
+            <button style="margin-left: 40px;" type="submit">Enviar solicitud</button>
         </form>
     </div>
 </body>
