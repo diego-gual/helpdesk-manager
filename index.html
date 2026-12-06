@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>Solicitar Ayuda | Empresa</title>
+
+    <div style="display: flex;">
+        <h1>Servicio de ayuda: Registrar solicitud.</h1>
+        <img id="iniciarsesion"  src="./imagenes/logo.png" >
+    </div>
+</head>
+<body>
+    <div id="txt2">
+        <p>
+            Bienvenido al<b>Centro de Soporte de Tecnologías de la Información.</b>
+            A través de esta plataforma podrás reportar incidencias técnicas,
+            solicitar asistencia y comunicar cualquier inconveniente relacionado
+            con los equipos informáticos, aplicaciones o herramientas digitales
+            utilizadas en tu entorno laboral.
+
+            <br> <br>
+        
+            Nuestro equipo de soporte evaluará tu solicitud y te brindará
+            asistencia para restablecer el correcto funcionamiento de tus
+            herramientas de trabajo.
+        </p>
+    </div>
+    
+    <div id="div1">
+        <h2>¿Cómo funciona el servicio?</h2>
+        <p>
+            Para registrar una incidencia, completa el formulario indicando
+            detalladamente el problema que estás experimentando y adjunta
+            una captura de pantalla o fotografía que permita identificar
+            mejor la situación.
+            <br> <br> 
+        
+            Una vez enviada la solicitud, nuestro equipo de soporte revisará
+            la información proporcionada, realizará una evaluación inicial
+            y se pondrá en contacto contigo para coordinar las acciones
+            necesarias.
+        </p>
+    </div>
+    
+    <br>
+    
+    <div id="div1">
+        
+        <h2>¿Cuánto tiempo demora la atención?</h2>
+        
+        <p>
+            El tiempo estimado de primera respuesta es de<b>30 a 60 minutos</b>
+
+            dentro del horario habitual de atención. Este plazo puede variar
+       
+
+            dependiendo de la complejidad de la incidencia, la disponibilidad
+
+            del personal técnico y el volumen de solicitudes recibidas.
+        </p>
+            <br>
+
+            <div id="atencion">
+                <b>Horario de atención: lunes a viernes, de 08:00 a 18:00 horas.</b>
+                <br><br>
+                
+                <span>Las solicitudes registradas fuera del horario establecido</span>
+            </div>
+
+    </div>
+    
+    <br>
+    
+    <div id="importante">
+
+        <h2>Información importante</h2>
+
+        <p>
+    
+            Esta plataforma está destinada exclusivamente a los colaboradores
+        
+    
+            que desempeñan sus funciones bajo modalidades de<b>REMOTO O SEMIPRESENCIAL.</b>
+        
+       
+            Los colaboradores que desarrollen sus actividades de manera
+       
+            completamente presencial deberán dirigirse al área de Soporte
+       
+            Técnico o Mesa de Ayuda de TI para recibir asistencia directa.
+        </p>
+      
+        <br>
+            
+        <div id="atencion"> 
+            Recuerda coloca<b>información clara y precisa</b>para facilitar 
+            el diagnóstico y reducir los tiempos de resolución.
+        </div>
+
+    </div>
+
+
+    <br><br>
+
+
+    <div>
+   
+   
+        <h2>Registrar nueva solicitud</h2>
+        
+        <p>
+    
+            Completa los siguientes campos para registrar tu incidencia.
+        
+            La información proporcionada será utilizada por el equipo
+       
+            de Soporte TI para evaluar y gestionar tu solicitud.
+    
+        </p>
+
+    
+        <p>
+        
+            <b>* Todos los campos son obligatorios.</b>
+    
+        </p>
+        
+        <form id="uploadForm">
+        
+            <label for="description">Descripción de la incidencia</label>
+        
+            <textarea
+                id="description"
+                name="description"
+                maxlength="500"
+                placeholder="Describe el problema..."
+                required
+                ></textarea>
+                
+                <p id="charCount">0/500</p>
+                
+                <label for="image">Evidencia del problema</label>
+                
+                <p>
+            
+                    Adjunta una captura de pantalla o fotografía que permita
+            
+                    identificar la incidencia reportada.
+        
+                </p>
+                
+                <input
+            
+                type="file"
+                id="image"
+                name="image"
+                accept="image/*"
+                required
+                >
+                
+                <button type="submit">Enviar solicitud</button>
+            </form>
+        </div>
+</body>
+</html>
