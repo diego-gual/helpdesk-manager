@@ -1,10 +1,27 @@
 const form = document.getElementById("uploadForm"); 
 
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
 
-  const description = document.getElementById("description").value;
-  const image = document.getElementById("image").files[0];
-  console.log(description);
-  console.log(image)
-});
+form.addEventListener('submit', async (e) => {
+    
+    e.preventDefault()
+
+    const description = document.getElementById("description").value;
+    console.log(description);
+
+
+    const datos = new FormData(form)
+
+    try {
+        const respuesta = await fetch('http://localhost:3000/subir', {
+            method: 'POST',
+            body: datos
+        })
+
+        const resultado = await respuesta.text()
+
+        console.log(resultado)
+
+    } catch (error) {
+        console.log('Error:', error)
+    }
+})
