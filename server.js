@@ -4,6 +4,9 @@ const fs = require('fs')
 const app = express()
 const path = require('path')
 
+if (!fs.existsSync('solicitudes.json')) fs.writeFileSync('solicitudes.json', '[]')
+fs.mkdirSync('imagenes-solicitudes', { recursive: true })
+
 app.use(express.static(path.join(__dirname, 'public')))
 
 const storage = multer.diskStorage({
