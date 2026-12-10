@@ -22,6 +22,6 @@ form.addEventListener('submit', async (e) => {
         console.log(resultado)
 
     } catch (error) {
-        console.log('Error:', error)
+        mensaje.textContent = 'Error, vuelva a intentar luego'
     }
 })

@@ -1,24 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Iniciar sesion | Empresa</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="login.js" defer></script>
+    <title>Iniciar sesión | Empresa</title>
 </head>
 <body>
-    <h1>Iniciar sesion</h1>
 
-    <form>
+    <header class="encabezado">
+        <h1>Iniciar sesión: Panel de soporte.</h1>
 
+        <div class="marca">
+            <img class="logo" src="./imagenes/logo.png" alt="Logo de Empresa">
+            <a class="btn-volver" href="index.html">Volver al inicio</a>
+        </div>
+    </header>
 
+    <div class="bloque">
+        <h2>Acceso para administradores</h2>
 
+        <p>
+            Ingresa tus credenciales para ver y responder las solicitudes
+            registradas por los colaboradores.
+        </p>
 
+        <form id="loginForm">
 
+            <label for="usuario">Usuario</label>
+            <input
+                type="text"
+                id="usuario"
+                name="usuario"
+                autocomplete="username"
+                required
+            >
 
+            <label for="contra">Contraseña</label>
+            <input
+                type="password"
+                id="contra"
+                name="contra"
+                autocomplete="current-password"
+                required
+            >
 
-        <button style="margin-left: 40px;" type="submit">Enviar solicitud</button>
+            <p id="mensaje"></p>
 
-    </form>
-    
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+
 </body>
 </html>
