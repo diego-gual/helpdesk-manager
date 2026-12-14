@@ -12,13 +12,14 @@ form.addEventListener('submit', async (e) => {
     const contra = inputContra.value
 
     try {
-        const respuesta = await fetch('http://localhost:3000/login', {
+        const respuesta = await fetch('/login', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ usuario, contra })
         })
 
         if (respuesta.ok) {
+            console.log("correcto")
             location.href = 'index.html'
         } else if (respuesta.status === 429) {
             mensaje.textContent = 'Demasiados intentos. Espera unos minutos.'
@@ -28,6 +29,6 @@ form.addEventListener('submit', async (e) => {
         }
 
     } catch (error) {
-        mensaje.textContent = 'Error, vuelva a intentar luego'
+        console.log("error")
     }
 })

@@ -65,7 +65,7 @@ h2 {
     width: 65%;
 }
 
-p {
+.p {
     border-left: 4px solid;
     margin-left: 40px;
     padding-left: 15px;
@@ -126,5 +126,39 @@ p {
 
 #uploadForm button:hover {
     background-color: rgb(40, 65, 190);
+}
+
+.solicitud{
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+
+}
+
+
+h3 {
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+
+.respondida {
+    width: 65%;
+    margin-left: 40px;
+    padding: 10px 20px;
+    border: 1px solid rgb(57, 87, 221);
+    border-radius: 8px;
+}
+
+.resuelto {
+    color: green;
+    font-weight: bold;
+}
+
+.solicitud .descripcion {
+    max-height:150px;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
 }
 

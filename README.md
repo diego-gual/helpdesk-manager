@@ -1,7 +1,25 @@
-# helpdesk-manager
+# Helpdesk Manager
 
-Simple web app to report IT problems, manage support tickets, and keep track of their status.
+A simple web app to report IT problems and answer them. Built with HTML, CSS, JavaScript and Node.js (Express, express-session, Multer)
 
-Status: Currently under development. The project is not yet complete, and new features and improvements are still being implemented.
+Users send a request with a description and a screenshot. An admin logs in, sees all requests and replies to them. Answered requests show up on the public page.
 
-Built with HTML, CSS, JavaScript, and Node.js.
+This is a test version I made to learn
+
+## Run it
+
+Needs Node.js 18.11 or newer.
+
+```
+npm install
+npm start
+```
+
+Open http://localhost:3000
+
+## Admin login
+
+Go to http://localhost:3000/login.html
+
+- User: `admin`
+- Password: `1234`

@@ -14,7 +14,7 @@
 
         <div class="marca">
             <img class="logo" src="./imagenes/logo.png" alt="Logo de Empresa">
-            <a class="btn-login" href="login.html">
+            <a class="btn-login" id="btnLogin" href="login.html">
                 Iniciar sesión
             </a>
         </div>
@@ -22,8 +22,9 @@
 
     <br>
 
+
     <div id="txt2">
-        <p>
+        <p  class="p">
             Bienvenido al <b>Centro de Soporte de Tecnologías de la Información.</b>
             A través de esta plataforma podrás reportar incidencias técnicas,
             solicitar asistencia y comunicar cualquier inconveniente relacionado
@@ -40,7 +41,7 @@
 
     <div class="bloque">
         <h2>¿Cómo funciona el servicio?</h2>
-        <p>
+        <p  class="p">
             Para registrar una incidencia, completa el formulario indicando
             detalladamente el problema que estás experimentando y adjunta
             una captura de pantalla o fotografía que permita identificar
@@ -60,7 +61,7 @@
 
         <h2>¿Cuánto tiempo demora la atención?</h2>
 
-        <p>
+        <p  class="p">
             El tiempo estimado de primera respuesta es de <b>30 a 60 minutos</b>
             dentro del horario habitual de atención. Este plazo puede variar
             dependiendo de la complejidad de la incidencia, la disponibilidad
@@ -83,7 +84,7 @@
 
         <h2>Información importante</h2>
 
-        <p>
+        <p  class="p">
             Esta plataforma está destinada exclusivamente a los colaboradores
             que desempeñan sus funciones bajo modalidades de <b>REMOTO O SEMIPRESENCIAL.</b>
             Los colaboradores que desarrollen sus actividades de manera
@@ -102,17 +103,17 @@
 
     <br><br>
 
-    <div>
+    <div id="parausuarios">
 
         <h2>Registrar nueva solicitud</h2>
 
-        <p style="width: 65%;">
+        <p  class="p" style="width: 65%;">
             Completa los siguientes campos para registrar tu incidencia.
             La información proporcionada será utilizada por el equipo
             de Soporte TI para evaluar y gestionar tu solicitud.
         </p>
 
-        <p>
+        <p  class="p">
             <b>* Todos los campos son obligatorios.</b>
         </p>
 
@@ -129,11 +130,11 @@
                 required
             ></textarea>
 
-            <p id="charCount">0/500</p>
+            <p  class="p" id="charCount">0/500</p>
 
             <label style="margin-left: 40px;" for="image">Evidencia del problema</label>
 
-            <p>
+            <p  class="p">
                 Adjunta una captura de pantalla o fotografía que permita
                 identificar la incidencia reportada.
             </p>
@@ -149,6 +150,31 @@
 
             <button style="margin-left: 40px;" type="submit">Enviar solicitud</button>
         </form>
+    </div>
+
+    <div id="adminsito" hidden>
+        <h2>Solicitudes de usuarios:</h2>
+        <p class="p">Tienes acceso a las ultimas solicitudes hechas por usuarios</p>
+
+        <div style= "grid-template-columns: repeat(2, 1fr);
+        display: grid;" id="sol" >  
+            <!--apoyo-->
+            <h3>Cantidad de solicitudes (0)</h3>
+
+                  
+            
+        </div>
+
+
+
+    </div>
+
+
+
+    <div id="respondidas">
+
+
+        
     </div>
 </body>
 </html>
