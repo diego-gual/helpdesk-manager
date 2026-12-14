@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "numerosolicitud": "Solicitud 0",
+    "descripcion": "Desde esta mañana mi computadora presenta problemas para conectarse a la red Wi-Fi. La conexión se interrumpe constantemente y, cuando consigo conectarme, la velocidad es bastante baja. Ya reinicié el equipo y el router, pero el problema continúa.\r\n\r\nAdjunto una captura del error que aparece al intentar conectarme. ¿Podrían ayudarme a revisar qué está sucediendo?",
+    "archivo": "solicitud0.png",
+    "respuesta": "solucion..."
+  }
+]

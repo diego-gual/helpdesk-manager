@@ -6,6 +6,8 @@ Users send a request with a description and a screenshot. An admin logs in, sees
 
 This is a test version I made to learn
 
+![Demo](capturas/demo.gif)
+
 ## Run it
 
 Needs Node.js 18.11 or newer.
