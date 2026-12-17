@@ -8,6 +8,21 @@ This is a test version I made to learn
 
 ![Demo](capturas/demo.gif)
 
+## Live demo
+
+https://helpdesk-manager.onrender.com
+
+Admin panel: https://helpdesk-manager.onrender.com/login.html
+
+- User: `demo`
+- Password: `helpdeskdemo-2026`
+
+Notes:
+
+- This is a public demo. Please don't upload personal information.
+- Data (requests and images) resets when the server restarts.
+- The first load can take about a minute because the free server goes to sleep when nobody uses it.
+
 ## Run it
 
 Needs Node.js 18.11 or newer.
