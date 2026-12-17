@@ -12,6 +12,14 @@ This is a test version I made to learn
 
 Needs Node.js 18.11 or newer.
 
+Copy `.env.example` to `.env` (the admin user, password and session secret are read from there):
+
+```
+cp .env.example .env
+```
+
+On Windows CMD use `copy .env.example .env`. Then:
+
 ```
 npm install
 npm start
@@ -19,9 +27,12 @@ npm start
 
 Open http://localhost:3000
 
+To restart the server automatically when you change the code, use `npm run dev` instead of `npm start`.
+
 ## Admin login
 
 Go to http://localhost:3000/login.html
 
-- User: `admin`
-- Password: `1234`
+Use the values from your `.env`. With the example file: user `admin`, password `1234`. Change them if you use this for anything other than a local test.
+
+Uploads: only PNG and JPG images, up to 5 MB.

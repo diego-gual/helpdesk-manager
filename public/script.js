@@ -10,6 +10,8 @@ form.addEventListener('submit', async (e) => {
 
 
     const datos = new FormData(form)
+    const mensaje = document.getElementById('mensajeSolicitud')
+    mensaje.textContent = ''
 
     try {
         const respuesta = await fetch('http://localhost:3000/subir', {
@@ -17,16 +19,20 @@ form.addEventListener('submit', async (e) => {
             body: datos
         })
 
-        if (respuesta.ok) {
-            form.reset()
-        }
-
         const resultado = await respuesta.text()
 
-        console.log(resultado)
+        if (respuesta.ok) {
+            form.reset()
+            mensaje.style.color = 'green'
+        } else {
+            mensaje.style.color = 'red'
+        }
+
+        mensaje.textContent = resultado
 
     } catch (error) {
-        console.log("error al enviar")
+        mensaje.style.color = 'red'
+        mensaje.textContent = 'No se pudo conectar con el servidor.'
     }
 })
 
