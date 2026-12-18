@@ -14,7 +14,7 @@ form.addEventListener('submit', async (e) => {
     mensaje.textContent = ''
 
     try {
-        const respuesta = await fetch('http://localhost:3000/subir', {
+        const respuesta = await fetch('/subir', {
             method: 'POST',
             body: datos
         })
